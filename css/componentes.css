@@ -1,0 +1,131 @@
+/* Estilos de cada elemento (antes estaban dentro del HTML). Van después de estilos.css para mantener la misma prioridad. */
+.e001{width: 100%; background: #0b0b0c; color: #f2efe8; font-family: 'Instrument Sans', system-ui, sans-serif; box-sizing: border-box}
+.e002{padding: 0 96px; border-bottom: 1px solid var(--accentLine); position: sticky; top: 0; z-index: 10; background: rgba(11,11,12,0.9); backdrop-filter: blur(10px)}
+.e003{max-width: 1248px; margin: 0 auto; height: 88px; display: flex; align-items: center; justify-content: space-between}
+.e004{font-family: 'Big Shoulders Display', 'Roboto Condensed', 'Arial Narrow', sans-serif-condensed, Impact, sans-serif; font-weight: 800; font-size: 28px; letter-spacing: 0.06em; text-transform: uppercase}
+.e005{display: flex; align-items: center; gap: 40px; font-size: 15px; font-weight: 500; color: #a8a59c}
+.e006{display: inline-flex; align-items: center; gap: 10px; color: #f2efe8; font-weight: 600}
+.e007{flex-shrink: 0; filter: drop-shadow(0 0 6px var(--accentLine))}
+.e008{background: linear-gradient(135deg, var(--accentLight) 0%, var(--accent) 50%, var(--accentDeep) 100%); color: #0b0b0c; box-shadow: 0 0 28px var(--accentGlow); padding: 13px 22px; border-radius: 4px; font-weight: 700; font-size: 14px; letter-spacing: 0.04em; text-transform: uppercase}
+.e009{padding: 96px 96px 120px; position: relative; overflow: hidden; background-image: linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px); background-size: 72px 72px}
+.e010{position: absolute; left: 50%; bottom: -30px; transform: translateX(-50%); font-family: 'Big Shoulders Display', 'Roboto Condensed', 'Arial Narrow', sans-serif-condensed, Impact, sans-serif; font-weight: 900; font-size: 300px; line-height: 0.8; letter-spacing: 0.02em; color: transparent; -webkit-text-stroke: 2px var(--accentGlow); white-space: nowrap}
+.e011{position: absolute; left: -8%; top: 24%; width: 72%; height: 2px; transform: rotate(-13deg); background: linear-gradient(90deg, transparent, var(--accentLight), transparent); opacity: 0.4; box-shadow: 0 0 16px var(--accent)}
+.e012{position: absolute; left: 38%; top: 62%; width: 62%; height: 1px; transform: rotate(-13deg); background: linear-gradient(90deg, transparent, var(--accent), transparent); opacity: 0.35; box-shadow: 0 0 12px var(--accent)}
+.e013{position: absolute; left: -12%; top: 84%; width: 50%; height: 1px; transform: rotate(-13deg); background: linear-gradient(90deg, transparent, var(--accentLight), transparent); opacity: 0.25; box-shadow: 0 0 10px var(--accent)}
+.e014{position: relative; z-index: 1; max-width: 1248px; margin: 0 auto; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; align-items: center}
+.e015{grid-column: span 7}
+.e016{display: flex; align-items: center; gap: 14px; font-size: 14px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent)}
+.e017{margin: 28px 0 0; font-family: 'Big Shoulders Display', 'Roboto Condensed', 'Arial Narrow', sans-serif-condensed, Impact, sans-serif; font-weight: 900; font-size: 120px; line-height: 0.92; text-transform: uppercase; letter-spacing: -0.01em}
+.e018{display: block}
+.e019{display: block; color: var(--accent); text-shadow: 0 0 6px var(--accentLine), 0 0 28px var(--accentLine), 0 0 72px var(--accentGlow)}
+.e020{margin: 36px 0 0; max-width: 560px; font-size: 20px; line-height: 1.55; color: #f2efe8}
+.e021{margin-top: 44px; display: flex; align-items: center; gap: 20px}
+.e022{display: inline-flex; align-items: center; gap: 12px; background: linear-gradient(135deg, var(--accentLight) 0%, var(--accent) 50%, var(--accentDeep) 100%); color: #0b0b0c; box-shadow: 0 0 28px var(--accentGlow); padding: 20px 32px; border-radius: 4px; font-weight: 700; font-size: 16px; letter-spacing: 0.04em; text-transform: uppercase}
+.e023{display: inline-flex; align-items: center; gap: 10px; padding: 20px 8px; font-weight: 600; font-size: 16px; color: #f2efe8}
+.e024{margin-top: 48px; display: flex; align-items: center; gap: 18px; font-size: 16px; line-height: 1.4; color: #f2efe8; position: static; width: 100%}
+.e025{font-family: "Big Shoulders Display", "Roboto Condensed", "Arial Narrow", sans-serif-condensed, Impact, sans-serif; font-weight: 900; font-size: 64px; line-height: 1; color: var(--accentLight); text-shadow: 0 0 6px var(--accentLine), 0 0 26px var(--accentLine), 0 0 60px var(--accentGlow)}
+.e026{font-size: 22px; line-height: 1.3}
+.e027{grid-column: span 5; position: relative}
+.e028{position: absolute; top: 22px; left: 22px; right: -22px; bottom: -22px; border: 2px solid var(--accent); border-radius: 6px}
+.e029{position: relative; height: 720px; background: #141416; border: 1px solid var(--accentLine); box-shadow: 0 0 80px var(--accentGlow); border-radius: 6px; overflow: hidden}
+.e030{display: block; width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: 50% 65%}
+.e031{position: absolute; left: -24px; bottom: 40px; background: rgba(11,11,12,0.88); border: 1px solid var(--accent); box-shadow: 0 0 28px var(--accentGlow); backdrop-filter: blur(8px); padding: 16px 24px; border-radius: 4px}
+.e032{font-family: 'Big Shoulders Display', 'Roboto Condensed', 'Arial Narrow', sans-serif-condensed, Impact, sans-serif; font-weight: 800; font-size: 28px; letter-spacing: 0.06em; text-transform: uppercase; color: #f2efe8; line-height: 1.1}
+.e033{margin-top: 6px; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent)}
+.e034{border-top: 1px solid var(--accentLine); border-bottom: 1px solid var(--accentLine); padding: 16px 96px; background: linear-gradient(135deg, var(--accentLight) 0%, var(--accent) 50%, var(--accentDeep) 100%)}
+.e035{max-width: 1248px; margin: 0 auto; display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 16px; font-family: 'Big Shoulders Display', 'Roboto Condensed', 'Arial Narrow', sans-serif-condensed, Impact, sans-serif; font-weight: 800; font-size: 38px; letter-spacing: 0.05em; text-transform: uppercase; color: #0b0b0c}
+.e036{padding: 8px 26px; border: 2px solid rgba(11,11,12,0.4); border-radius: 999px; background: rgba(11,11,12,0.1); white-space: nowrap}
+.e037{padding: 128px 96px; background: #101012; border-top: 1px solid var(--accentLine); border-bottom: 1px solid var(--accentLine)}
+.e038{max-width: 1248px; margin: 0 auto}
+.e039{font-size: 14px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent)}
+.e040{margin: 20px 0 0; font-family: 'Big Shoulders Display', 'Roboto Condensed', 'Arial Narrow', sans-serif-condensed, Impact, sans-serif; font-weight: 900; font-size: 84px; line-height: 0.95; text-transform: uppercase}
+.e041{margin-top: 88px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; align-items: stretch}
+.e042{background: #141416; border: 1px solid var(--accentLine); box-shadow: 0 0 32px var(--accentGlow), inset 0 1px 0 var(--accentLine); border-radius: 6px; padding: 44px 36px; display: flex; flex-direction: column; gap: 24px}
+.e043{font-family: 'Big Shoulders Display', 'Roboto Condensed', 'Arial Narrow', sans-serif-condensed, Impact, sans-serif; font-weight: 800; font-size: 38px; text-transform: uppercase}
+.e044{margin-top: 8px; font-size: 16px; color: #a8a59c}
+.e045{display: flex; align-items: baseline; gap: 8px}
+.e046{font-family: 'Big Shoulders Display', 'Roboto Condensed', 'Arial Narrow', sans-serif-condensed, Impact, sans-serif; font-weight: 900; font-size: 68px; line-height: 1}
+.e047{font-size: 16px; color: #a8a59c}
+.e048{flex-grow: 1; display: flex; flex-direction: column; gap: 12px}
+.e049{font-size: 16px; color: #f2efe8}
+.e050{display: block; text-align: center; padding: 18px 24px; border: 1px solid var(--accent); border-radius: 4px; font-weight: 700; font-size: 15px; letter-spacing: 0.04em; text-transform: uppercase}
+.e051{align-self: flex-start; border: 1px solid var(--accent); color: var(--accent); padding: 6px 12px; border-radius: 3px; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase}
+.e052{background: linear-gradient(135deg, var(--accentLight) 0%, var(--accent) 50%, var(--accentDeep) 100%); color: #0b0b0c; border-radius: 6px; box-shadow: 0 0 0 1px var(--accentLight), 0 0 24px var(--accentLine), 0 0 90px var(--accentGlow); transform: translateY(-20px); padding: 44px 36px; display: flex; flex-direction: column; gap: 24px; position: relative}
+.e053{position: absolute; top: -14px; right: 20px; background: #0b0b0c; color: var(--accent); padding: 7px 12px; border-radius: 3px; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase}
+.e054{margin-top: 8px; font-size: 16px; color: rgba(11,11,12,0.82)}
+.e055{font-size: 16px; color: rgba(11,11,12,0.82)}
+.e056{font-size: 16px}
+.e057{align-self: flex-start; border: 1px solid #0b0b0c; padding: 6px 12px; border-radius: 3px; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase}
+.e058{display: block; text-align: center; padding: 18px 24px; background: #0b0b0c; color: #f2efe8; border-radius: 4px; font-weight: 700; font-size: 15px; letter-spacing: 0.04em; text-transform: uppercase}
+.e059{margin-top: 56px; background: #141416; border: 1px solid var(--accentLine); border-radius: 6px; padding: 32px 36px}
+.e060{font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent)}
+.e061{margin-top: 20px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; font-size: 16px; line-height: 1.5}
+.e062{display: flex; gap: 12px}
+.e063{flex-shrink: 0; margin-top: 2px}
+.e064{margin: 32px 0 0; font-size: 15px; color: #77746c}
+.e065{margin: 12px 0 0; font-size: 15px; color: #77746c}
+.e066{color: var(--accentLight); text-decoration: underline}
+.e067{padding: 128px 96px}
+.e068{display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; align-items: start}
+.e069{position: relative; height: 760px; background: #141416; border: 1px solid var(--accentLine); box-shadow: 0 0 80px var(--accentGlow); border-radius: 6px; overflow: hidden}
+.e070{display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%}
+.e071{grid-column: 7 / span 6}
+.e072{margin: 32px 0 0; font-size: 19px; line-height: 1.65; color: #a8a59c}
+.e073{margin: 20px 0 0; font-size: 19px; line-height: 1.65; color: #a8a59c}
+.e074{margin-top: 96px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px}
+.e075{background: #141416; border: 1px solid var(--accentLine); box-shadow: 0 0 32px var(--accentGlow), inset 0 1px 0 var(--accentLine); border-radius: 6px; padding: 40px 36px}
+.e076{font-family: 'Big Shoulders Display', 'Roboto Condensed', 'Arial Narrow', sans-serif-condensed, Impact, sans-serif; font-weight: 800; font-size: 64px; line-height: 1; letter-spacing: 0.04em; color: var(--accentLight); text-shadow: 0 0 8px var(--accentLine), 0 0 32px var(--accentGlow)}
+.e077{margin-top: 20px; font-family: 'Big Shoulders Display', 'Roboto Condensed', 'Arial Narrow', sans-serif-condensed, Impact, sans-serif; font-weight: 800; font-size: 40px; text-transform: uppercase}
+.e078{margin: 14px 0 0; font-size: 17px; line-height: 1.6; color: #a8a59c}
+.e079{margin-top: 96px}
+.e080{margin-top: 32px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px}
+.e081{border-top: 2px solid var(--accent); padding-top: 24px}
+.e082{margin-bottom: 12px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent)}
+.e083{font-family: 'Big Shoulders Display', 'Roboto Condensed', 'Arial Narrow', sans-serif-condensed, Impact, sans-serif; font-weight: 800; font-size: 30px; text-transform: uppercase}
+.e084{margin: 10px 0 0; font-size: 16px; line-height: 1.6; color: #a8a59c}
+.e085{border-top: 2px solid var(--accentLine); padding-top: 24px}
+.e086{margin-top: 56px; display: flex; align-items: center; gap: 32px; background: #141416; border: 1px solid var(--accentLine); box-shadow: 0 0 32px var(--accentGlow), inset 0 1px 0 var(--accentLine); border-radius: 6px; padding: 32px 36px}
+.e087{width: 96px; height: 96px; flex-shrink: 0; border-radius: 22px; display: flex; align-items: center; justify-content: center; background: #1c2130}
+.e088{display: none}
+.e089{display: block; width: 96px; height: 96px; flex-shrink: 0; border-radius: 22px; box-shadow: 0 0 28px var(--accentGlow)}
+.e090{margin-top: 8px; font-family: 'Big Shoulders Display', 'Roboto Condensed', 'Arial Narrow', sans-serif-condensed, Impact, sans-serif; font-weight: 800; font-size: 36px; text-transform: uppercase; line-height: 1.1}
+.e091{margin: 10px 0 0; max-width: 760px; font-size: 17px; line-height: 1.6; color: #a8a59c}
+.e092{margin-top: 24px; display: flex; align-items: center; gap: 32px; background: #141416; border: 1px solid var(--accentLine); box-shadow: 0 0 32px var(--accentGlow), inset 0 1px 0 var(--accentLine); border-radius: 6px; padding: 32px 36px}
+.e093{display: block; width: 96px; height: 96px; flex-shrink: 0; border-radius: 22px}
+.e094{margin-top: 32px; background: #141416; border: 1px solid var(--accentLine); box-shadow: 0 0 32px var(--accentGlow), inset 0 1px 0 var(--accentLine); border-radius: 6px; padding: 40px 36px; text-align: center}
+.e095{margin-top: 28px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 28px}
+.e096{display: flex; flex-direction: column; align-items: center; gap: 14px}
+.e097{width: 120px; height: 120px; border-radius: 22px; box-shadow: 0 0 28px var(--accentGlow)}
+.e098{font-family: 'Big Shoulders Display', 'Roboto Condensed', 'Arial Narrow', sans-serif-condensed, Impact, sans-serif; font-weight: 800; font-size: 26px; text-transform: uppercase}
+.e099{max-width: 100%; overflow: visible}
+.e100{animation: dashL 0.9s linear infinite}
+.e101{width: 120px; height: 120px; border-radius: 22px; display: flex; align-items: center; justify-content: center; background: #1c2130}
+.e102{padding: 128px 96px; background: #101012; border-top: 1px solid var(--accentLine)}
+.e103{max-width: 1248px; margin: 0 auto; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px}
+.e104{grid-column: span 4}
+.e105{margin: 20px 0 0; font-family: 'Big Shoulders Display', 'Roboto Condensed', 'Arial Narrow', sans-serif-condensed, Impact, sans-serif; font-weight: 900; font-size: 72px; line-height: 0.95; text-transform: uppercase}
+.e106{grid-column: 6 / span 7; border-top: 1px solid var(--accentLine)}
+.e107{border-bottom: 1px solid var(--accentLine)}
+.e108{display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 28px 0; font-size: 20px; font-weight: 600; color: #f2efe8}
+.e109{font-family: 'Big Shoulders Display', 'Roboto Condensed', 'Arial Narrow', sans-serif-condensed, Impact, sans-serif; font-size: 36px; font-weight: 800; color: var(--accent); line-height: 1}
+.e110{margin: 0; padding: 0 48px 30px 0; font-size: 17px; line-height: 1.65; color: #a8a59c}
+.e111{padding: 96px 24px 24px}
+.e112{max-width: 640px; margin: 0 auto; text-align: center}
+.e113{font-family: 'Big Shoulders Display', 'Roboto Condensed', 'Arial Narrow', sans-serif-condensed, Impact, sans-serif; font-size: 18px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accentLight)}
+.e114{margin: 12px 0 32px; font-family: 'Big Shoulders Display', 'Roboto Condensed', 'Arial Narrow', sans-serif-condensed, Impact, sans-serif; font-size: 56px; line-height: 1; font-weight: 800; text-transform: uppercase; color: #f2efe8}
+.e115{width: 100%; max-width: 460px; height: auto; border-radius: 16px; border: 1px solid var(--accentLine)}
+.e116{margin-top: 32px}
+.e117{margin: 0; font-size: 19px; line-height: 1.65; color: #a8a59c}
+.e118{margin: 16px 0 0; font-size: 17px; line-height: 1.65; color: #a8a59c}
+.e119{padding: 136px 96px; text-align: center; border-top: 1px solid var(--accentLine); position: relative; overflow: hidden}
+.e120{position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); font-family: 'Big Shoulders Display', 'Roboto Condensed', 'Arial Narrow', sans-serif-condensed, Impact, sans-serif; font-weight: 900; font-size: 300px; line-height: 0.8; letter-spacing: 0.02em; color: transparent; -webkit-text-stroke: 2px var(--accentGlow); white-space: nowrap}
+.e121{position: relative; z-index: 1; max-width: 1000px; margin: 0 auto}
+.e122{margin: 0; font-family: 'Big Shoulders Display', 'Roboto Condensed', 'Arial Narrow', sans-serif-condensed, Impact, sans-serif; font-weight: 900; font-size: 140px; line-height: 0.9; text-transform: uppercase}
+.e123{display: block; color: var(--accent)}
+.e124{margin: 32px auto 0; max-width: 560px; font-size: 20px; line-height: 1.55; color: #ffffff; text-shadow: 0 0 14px #0b0b0c, 0 0 28px #0b0b0c}
+.e125{margin-top: 44px; display: inline-flex; align-items: center; gap: 12px; background: linear-gradient(135deg, var(--accentLight) 0%, var(--accent) 50%, var(--accentDeep) 100%); color: #0b0b0c; box-shadow: 0 0 28px var(--accentGlow); padding: 22px 40px; border-radius: 4px; font-weight: 700; font-size: 17px; letter-spacing: 0.04em; text-transform: uppercase}
+.e126{padding: 0 96px; border-top: 1px solid var(--accentLine)}
+.e127{max-width: 1248px; margin: 0 auto; height: 96px; display: flex; align-items: center; justify-content: space-between; font-size: 14px; color: #77746c}
+.e128{font-family: 'Big Shoulders Display', 'Roboto Condensed', 'Arial Narrow', sans-serif-condensed, Impact, sans-serif; font-weight: 800; font-size: 22px; letter-spacing: 0.06em; text-transform: uppercase; color: #f2efe8}
+.e129{display: inline-flex; align-items: center; gap: 10px; color: #f2efe8; font-weight: 600; vertical-align: middle}
+.e130{color: #a8a59c; text-decoration: underline}

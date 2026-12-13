@@ -1,0 +1,5 @@
+/* Animaciones */
+@keyframes pulseGlow{0%,100%{box-shadow:0 0 22px var(--accentGlow),0 0 0 0 rgba(30,155,255,0)}50%{box-shadow:0 0 48px var(--accent),0 0 0 8px rgba(30,155,255,.10)}}
+.appb{animation:pulseGlow 2.6s ease-in-out infinite}
+@keyframes dashL{to{stroke-dashoffset:-24}}
+@media (prefers-reduced-motion: reduce){.appb{animation:none}}

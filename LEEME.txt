@@ -1,0 +1,14 @@
+Landing Jorge StrongFit
+
+index.html        -> la página principal (solo HTML)
+terminos.html     -> términos y privacidad (solo HTML)
+css/estilos.css       -> colores, base y adaptación a celular
+css/componentes.css   -> estilos de cada bloque de la página
+css/animaciones.css   -> animaciones (brillo de los logos)
+css/terminos.css      -> estilos de terminos.html
+js/app.js         -> script pequeño (copia el logo de StrongFit a la tarjeta)
+fotos/            -> fotos y logos
+antes-despues.jpg -> foto de resultados
+
+Para verla: abre index.html. Para publicarla: sube toda la carpeta a Netlify
+(mantén las carpetas css, js y fotos junto a los archivos .html).

@@ -1,0 +1,18 @@
+/* Estilos de la página de términos y privacidad */
+:root{--accent:#1e9bff;--accentLight:#78c3ff;--accentLine:#1e9bff99}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:#0b0b0c;color:#f2efe8;font-family:'Instrument Sans',system-ui,sans-serif;line-height:1.65}
+a{color:var(--accentLight)}
+header{border-bottom:1px solid var(--accentLine);padding:0 24px}
+.hin{max-width:760px;margin:0 auto;height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-family:'Big Shoulders Display',Impact,sans-serif;font-weight:800;font-size:24px;letter-spacing:.06em;text-transform:uppercase}
+.back{font-size:15px;font-weight:600;text-decoration:none;color:var(--accentLight)}
+main{max-width:760px;margin:0 auto;padding:48px 24px 96px}
+h1{font-family:'Big Shoulders Display',Impact,sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(34px,7vw,56px);line-height:1;margin:0 0 20px}
+.nav2{display:flex;gap:20px;flex-wrap:wrap;margin:0 0 40px;font-size:15px;font-weight:600}
+h2{font-family:'Big Shoulders Display',Impact,sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(28px,6vw,40px);color:var(--accent);margin:56px 0 16px;scroll-margin-top:24px}
+h3{font-size:18px;margin:28px 0 8px}
+p,li{font-size:17px;color:#a8a59c;margin:0 0 12px}
+ul{padding-left:22px;margin:0 0 12px}
+.upd{font-size:14px;color:#77746c}
+.t001{margin-top:56px}
