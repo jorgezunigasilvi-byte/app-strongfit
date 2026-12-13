@@ -12,5 +12,3 @@ antes-despues.jpg -> foto de resultados
 
 Para verla: abre index.html.
 
-
-#0b0b0c

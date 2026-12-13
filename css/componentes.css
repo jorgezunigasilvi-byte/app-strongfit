@@ -1,5 +1,5 @@
 /* Estilos de cada elemento (antes estaban dentro del HTML). Van después de estilos.css para mantener la misma prioridad. */
-.e001{width: 100%; background: red; color: #f2efe8; font-family: 'Instrument Sans', system-ui, sans-serif; box-sizing: border-box}
+.e001{width: 100%; background: #0b0b0c; color: #f2efe8; font-family: 'Instrument Sans', system-ui, sans-serif; box-sizing: border-box}
 .e002{padding: 0 96px; border-bottom: 1px solid var(--accentLine); position: sticky; top: 0; z-index: 10; background: rgba(11,11,12,0.9); backdrop-filter: blur(10px)}
 .e003{max-width: 1248px; margin: 0 auto; height: 88px; display: flex; align-items: center; justify-content: space-between}
 .e004{font-family: 'Big Shoulders Display', 'Roboto Condensed', 'Arial Narrow', sans-serif-condensed, Impact, sans-serif; font-weight: 800; font-size: 28px; letter-spacing: 0.06em; text-transform: uppercase}
